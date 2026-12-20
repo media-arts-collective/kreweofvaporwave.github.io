@@ -39,6 +39,9 @@ if [ -n "$conflict_files" ]; then
   fail=1
 fi
 
+echo "==> vkvcv.html matches cv.tsv and press.tsv"
+python3 bin/build-cv.py --check || fail=1
+
 if [ "$fail" -ne 0 ]; then
   echo "!! ci: at least one check failed" >&2
   exit 1
