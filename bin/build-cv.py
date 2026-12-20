@@ -75,7 +75,7 @@ def render():
             die(f"a public row needs a URL source ({r['title']})")
         when(r["date"])
     out = [BEGIN, '<h2>Curriculum Vitae</h2>',
-           '<p>The Virtual Krewe of Vaporwave, New Orleans, founded 2016. Media Arts Collective is its nonprofit home.</p>']
+           '<p>The Virtual Krewe of Vaporwave is a New Orleans art collective founded in 2016. Since 2025 its contracted work runs through Media Arts Collective, a New Orleans 501(c)(3) nonprofit (<a href="https://nomac.org" target="_blank">nomac.org</a>).</p>']
     for key, name in SECTIONS:
         shown = sorted((r for r in cv if r["section"] == key and r["show"] == "yes"),
                        key=lambda r: r["date"], reverse=True)
